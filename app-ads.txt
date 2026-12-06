@@ -1,2 +1,2 @@
-# app-ads.txt for artisandhq (slide., sudoku., 2048.)
+# app-ads.txt for artisandhq (slide.)
 google.com, pub-3825343669235667, DIRECT, f08c47fec0942fa0
